@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54">
+        <!-- Circular queue badge background -->
+        <path
+            android:fillColor="#FF9F1C"
+            android:pathData="M54,26 C38.54,26 26,38.54 26,54 C26,69.46 38.54,82 54,82 C69.46,82 82,69.46 82,54 C82,38.54 69.46,26 54,26 Z" />
+        <!-- Inner ring -->
+        <path
+            android:fillColor="#0A1128"
+            android:pathData="M54,30 C40.75,30 30,40.75 30,54 C30,67.25 40.75,78 54,78 C67.25,78 78,67.25 78,54 C78,40.75 67.25,30 54,30 Z" />
+        <!-- Stylized shears and clock tick symbol -->
+        <!-- Clock hands in amber -->
+        <path
+            android:strokeColor="#FF9F1C"
+            android:strokeWidth="3.2"
+            android:strokeLineCap="round"
+            android:fillColor="#00000000"
+            android:pathData="M54,54 L54,40 M54,54 L63,58" />
+        <!-- Left scissor blade and loop -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M44,42 C41.5,39.5 37.5,39.5 35,42 C32.5,44.5 32.5,48.5 35,51 C36.8,52.8 39.5,53.2 41.5,52.2 L49,60 L51.5,57.5 L43.5,49.5 C44.5,47.5 44,44.5 44,42 Z M37,49 C35.9,47.9 35.9,46.1 37,45 C38.1,43.9 39.9,43.9 41,45 C42.1,46.1 42.1,47.9 41,49 C39.9,50.1 38.1,50.1 37,49 Z" />
+        <!-- Right scissor blade and loop -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M64,42 C66.5,39.5 70.5,39.5 73,42 C75.5,44.5 75.5,48.5 73,51 C71.2,52.8 68.5,53.2 66.5,52.2 L59,60 L56.5,57.5 L64.5,49.5 C63.5,47.5 64,44.5 64,42 Z M71,49 C72.1,47.9 72.1,46.1 71,45 C69.9,43.9 68.1,43.9 67,45 C65.9,46.1 65.9,47.9 67,49 C68.1,50.1 69.9,50.1 71,49 Z" />
+        <!-- Center accent rivet -->
+        <path
+            android:fillColor="#FF9F1C"
+            android:pathData="M54,52 C55.1,52 56,52.9 56,54 C56,55.1 55.1,56 54,56 C52.9,56 52,55.1 52,54 C52,52.9 52.9,52 54,52 Z" />
+        <!-- Trimo "T" crest bar at top -->
+        <path
+            android:fillColor="#2EC4B6"
+            android:pathData="M50,66 L58,66 C59.1,66 60,66.9 60,68 C60,69.1 59.1,70 58,70 L50,70 C48.9,70 48,69.1 48,68 C48,66.9 48.9,66 50,66 Z" />
+    </group>
+</vector>

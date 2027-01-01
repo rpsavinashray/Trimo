@@ -1,0 +1,6 @@
+{
+  "name": "Trimo",
+  "description": "Smart salon booking and real-time digital queue-management platform. Stop Waiting. Start Trimo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
